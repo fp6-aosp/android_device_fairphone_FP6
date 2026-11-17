@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (C) 2026 The LineageOS Project
+
+# Secure playback: the bitstream buffers are lent to the content protection VM
+allow mediacodec vendor_membuf_dev:chr_file r_file_perms;
+allow mediacodec vendor_vm_cp_bitstream_device:chr_file r_file_perms;
+
+allow mediacodec self:capability sys_nice;
