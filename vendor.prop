@@ -176,8 +176,14 @@ debug.c2.use_dmabufheaps=1
 debug.stagefright.c2inputsurface=-1
 debug.stagefright.ccodec=4
 debug.stagefright.omx_default_rank=0
+media.c2.hal.selection=aidl
 media.stagefright.thumbnail.prefer_hw_codecs=true
 ro.media.xml_variant.profiles=_volcano_v1
+ro.vendor.v4l2_codec2.decoder.supported.h264=true
+ro.vendor.v4l2_codec2.decoder.supported.hevc=true
+ro.vendor.v4l2_codec2.decoder.supported.vp9=true
+ro.vendor.v4l2_codec2.encoder.supported.h264=true
+ro.vendor.v4l2_codec2.encoder.supported.hevc=true
 
 ## Metadata Encryption
 ro.crypto.metadata_init_delete_all_keys.enabled=true
