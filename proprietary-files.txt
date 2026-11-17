@@ -77,7 +77,6 @@ vendor/lib64/soundfx/libshoebox.so
 vendor/firmware/aw882xx_acf.bin
 
 # Bluetooth
-vendor/lib64/libsoc_helper.so
 vendor/lib64/vendor.qti.hardware.bttpi-V3-ndk.so
 
 # CACert
@@ -677,7 +676,6 @@ system_ext/lib64/vendor.qti.diaghal@1.0.so
 vendor/bin/diag-router
 vendor/etc/init/vendor.qti.diag_userdebug.rc
 vendor/etc/vintf/manifest/vendor.qti.diag.hal.service.xml
-vendor/lib64/libdiag.so
 vendor/lib64/vendor.qti.diaghal@1.0.so;MODULE_SUFFIX=_vendor
 
 # Display config
@@ -1267,20 +1265,13 @@ vendor/etc/init/init.qti.qcv.rc
 vendor/bin/irsc_util
 vendor/bin/qrtr-ns
 vendor/etc/sec_config
-vendor/lib64/libidl.so
 vendor/lib64/libmdmdetect.so
 vendor/lib64/libqcci_legacy.so
 vendor/lib64/libqmi.so
-vendor/lib64/libqmi_cci.so
 vendor/lib64/libqmi_client_helper.so
 vendor/lib64/libqmi_client_qmux.so
-vendor/lib64/libqmi_common_so.so
 vendor/lib64/libqmi_csi.so
-vendor/lib64/libqmi_encdec.so
 vendor/lib64/libqmi_legacy.so
-vendor/lib64/libqmiservices.so
-vendor/lib64/libqrtr.so
-vendor/lib64/libqsocket.so
 vendor/lib64/libsystem_health_mon.so
 
 # QSPA
@@ -1434,7 +1425,6 @@ vendor/lib64/sensors.qsh.so
 vendor/lib64/vendor.qti.hardware.sensorscalibrate-V1-ndk.so
 
 # SMC Invoke
-vendor/lib64/libminksocket_vendor.so
 
 # SSR
 vendor/bin/ssr_diag
@@ -1481,7 +1471,6 @@ vendor/etc/thermal-engine.conf
 vendor/app/TimeService/TimeService.apk
 vendor/bin/time_daemon
 vendor/etc/init/init.time_daemon.rc
-vendor/lib64/libtime_genoff.so
 
 # Touchscreen
 vendor/firmware/EPH86XX_fw.bin
