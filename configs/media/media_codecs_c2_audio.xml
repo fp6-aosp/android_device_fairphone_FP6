@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+     SPDX-License-Identifier: Apache-2.0
+     Copyright (C) 2026 The LineageOS Project
+-->
+<Included>
+    <Decoders>
+        <MediaCodec name="c2.qti.alac.sw.decoder" type="audio/alac" rank="0">
+            <Limit name="channel-count" max="8" />
+            <Limit name="sample-rate" ranges="8000-192000" />
+            <Limit name="bitrate" range="1-100000000" />
+            <Limit name="concurrent-instances" max="2" />
+        </MediaCodec>
+    </Decoders>
+</Included>
