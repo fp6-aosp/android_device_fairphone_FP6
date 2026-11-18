@@ -179,13 +179,19 @@ debug.stagefright.omx_default_rank=0
 media.c2.hal.selection=aidl
 media.stagefright.thumbnail.prefer_hw_codecs=true
 ro.media.xml_variant.profiles=_volcano_v1
+ro.vendor.v4l2_codec2.decoder.supported.h264.low_latency=true
 ro.vendor.v4l2_codec2.decoder.supported.h264.secure=true
 ro.vendor.v4l2_codec2.decoder.supported.h264=true
+ro.vendor.v4l2_codec2.decoder.supported.hevc.low_latency=true
 ro.vendor.v4l2_codec2.decoder.supported.hevc.secure=true
 ro.vendor.v4l2_codec2.decoder.supported.hevc=true
+ro.vendor.v4l2_codec2.decoder.supported.vp9.low_latency=true
 ro.vendor.v4l2_codec2.decoder.supported.vp9.secure=true
 ro.vendor.v4l2_codec2.decoder.supported.vp9=true
 ro.vendor.v4l2_codec2.encoder.supported.h264=true
+ro.vendor.v4l2_codec2.encoder.supported.heic=true
+ro.vendor.v4l2_codec2.encoder.supported.hevc.cq=true
+ro.vendor.v4l2_codec2.encoder.supported.hevc.hdr=true
 ro.vendor.v4l2_codec2.encoder.supported.hevc=true
 
 ## Metadata Encryption
