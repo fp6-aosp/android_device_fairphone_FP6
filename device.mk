@@ -496,7 +496,14 @@ PRODUCT_PACKAGES += \
 
 # Sensors
 PRODUCT_PACKAGES += \
-    android.hardware.sensors-service.multihal
+    android.hardware.sensors-service.multihal \
+    init.qcom.sensors.sh \
+    init.vendor.sensors.rc \
+    sensors.qsh \
+    sensors.qti \
+    sensors.vl53l1 \
+    sscrpcd \
+    vendor.qti.hardware.sensorscalibrate-service
 
 PRODUCT_PACKAGES += \
     sensors.dynamic_sensor_hal

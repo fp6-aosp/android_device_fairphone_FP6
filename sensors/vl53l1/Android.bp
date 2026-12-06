@@ -1,0 +1,18 @@
+// SPDX-License-Identifier: Apache-2.0
+// Copyright (C) 2026 The LineageOS Project
+
+cc_library_shared {
+    name: "sensors.vl53l1",
+    relative_install_path: "hw",
+    vendor: true,
+
+    srcs: ["sensors_vl53l1.cpp"],
+
+    header_libs: ["libhardware_headers"],
+    shared_libs: ["liblog"],
+
+    cflags: [
+        "-Wall",
+        "-Werror",
+    ],
+}

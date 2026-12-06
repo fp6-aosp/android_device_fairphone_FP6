@@ -34,7 +34,7 @@ def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
 def lib_fixup_system_ext_suffix(lib: str, partition: str, *args, **kwargs):
     return f'{lib}_{partition}' if partition == 'system_ext' else None
 
-# Built from the BSP sources in hardware/qcom/bsp/camera
+# Built from the BSP sources in hardware/qcom/bsp
 libs_camx_source = (
     'com.qti.node.evadepth',
     'com.qti.node.gpu',
@@ -184,6 +184,18 @@ libs_camx_source = (
     'libcamxswprocessalgo',
     'libcamxtintlessalgo',
     'libisphwsetting',
+    'libqsh',
+    'libsensorcal',
+    'libsensorslog',
+    'libsns_device_mode_stub',
+    'libsns_dynamic_loader_stub',
+    'libsns_registry_skel',
+    'libsns_remote_proc_state_stub',
+    'libsnsapi',
+    'libsnsdiaglog',
+    'libsnsutils',
+    'sensors.qsh',
+    'vendor.qti.hardware.sensorscalibrate-V1-ndk',
 )
 
 lib_fixups: lib_fixups_user_type = {
@@ -211,15 +223,10 @@ blob_fixups: blob_fixups_user_type = {
         .add_line_if_missing('lseek: 1'),
     (
         'system_ext/lib64/vendor.qti.hardware.qccsyshal@1.2-halimpl.so',
-        'vendor/bin/sensors.qti',
         'vendor/lib64/com.qti.qseeaon.so',
         'vendor/lib64/libizat_core.so',
         'vendor/lib64/libqcrilNr.so',
-        'vendor/lib64/libqsh.so',
         'vendor/lib64/libqshcamera.so',
-        'vendor/lib64/libsensorcal.so',
-        'vendor/lib64/libsnsdiaglog.so',
-        'vendor/lib64/sensors.qsh.so',
     ): blob_fixup()
         .replace_needed('libprotobuf-cpp-full.so', 'libprotobuf-cpp-full-21.7-v.so')
         .replace_needed('libprotobuf-cpp-full-21.7.so', 'libprotobuf-cpp-full-21.7-v.so')
